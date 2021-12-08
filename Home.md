@@ -2,6 +2,8 @@ Welcome to the (is) wiki!
 
 Start with [section](https://mbcode.github.io/ec/) from other ncsa work
 
+Motivation: Want machine interpretability of free-text as known [things](https://blog.google/products/search/introducing-knowledge-graph-things-not/)
+
 [look](https://github.com/WDscholia/scholia/blob/master/scholia/api.py)-[up](https://github.com/lhncbc/metamaplite/blob/master/Design.md) (the shared) Name (of) the entities ([NER](https://en.wikipedia.org/wiki/Named-entity_recognition)), 
 incl [linking](https://en.wikipedia.org/wiki/Entity_linking) [relations](https://lhncbc.nlm.nih.gov/ii/tools/SemRep_SemMedDB_SKR.html) 
 
