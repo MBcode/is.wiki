@@ -11,4 +11,4 @@ which can then be [shown](https://lhce-brat.nlm.nih.gov/index.xhtml#/SKR/Factual
 
 Some [slides](https://docs.google.com/presentation/d/1hPkhgtFMYjKwesR_WVtMeA7ACHtAtTBo/edit?usp=sharing&ouid=112141946798542182515&rtpof=true&sd=true) and a [talk](https://docs.google.com/presentation/d/1wZlIDQSWRS3gkQVYUz-6I9vKtW0cPaBs/)
 
-While working through owl2metamaplite process found a mininmal-NER=[MER](https://github.com/lasigeBioTM/MER) which I will [try](https://mbobak.ncsa.illinois.edu/ec/ont/) in another(project's)domain
+While working through owl2metamaplite process found a mininmal-NER=[MER](https://github.com/lasigeBioTM/MER) which I will [try](https://mbobak.ncsa.illinois.edu/ec/ont/) in another(project's)domain[*](https://github.com/MBcode/is/tree/master/new)
